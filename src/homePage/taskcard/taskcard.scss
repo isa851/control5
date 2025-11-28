@@ -1,0 +1,46 @@
+.taskCard {
+    &_card {
+
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        &_item {
+            width: 20%;
+            height: auto;
+            border: 3px solid #000000;   
+            border-radius: 20px;
+            padding: 20px;
+
+            &_status {
+                p{
+                    font-size: 16px;
+                    text-align: right;
+                    color: red;
+                }
+            }
+
+            &_title {
+                font-size: 20px;
+                color: #000000;
+            }
+            &_description {
+                font-size: 16px;
+                color: #000000;
+                max-width: 400px;
+            }
+
+            &_buttons {
+                display: flex;
+                gap: 10px;
+                flex-direction: column;
+                button {
+                    padding: 8px;
+                    border: 2px solid #000000;
+                    border-radius: 20px;
+                    background-color: transparent;
+                    font-size: 18px;
+                }
+            }
+        }
+    }
+}

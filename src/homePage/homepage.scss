@@ -1,0 +1,22 @@
+.container {
+    margin: 0 auto; 
+    width: 100%;
+    max-width: 1400px;
+}
+
+.homePage{
+
+    &_tasks{
+        font-size: 35px;
+        color: #0475FF;
+    }
+
+    &_tasksList{
+        font-size: 25px;
+        color: #0475FF;
+    }
+    &_formAdd{
+        font-size: 35px;
+        color: #0475FF;
+    }
+}
